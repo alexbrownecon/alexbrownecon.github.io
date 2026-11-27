@@ -1492,3 +1492,23 @@ I also study the tools of experimental economics themselves, especially whether 
   "Coordinating Editor", not "Guo, Guofei").
 - Commit and push done from Claude Code at Alex's request ("push them and
   get github to record them"). The TAMU `papers/cv.pdf` upload remains Alex's.
+
+## 2026-11-27 — Working paper retitled (arXiv v6)
+
+- Velez and Brown, "Empirical Strategy-Proofness" is now "Robust
+  Implementation in Approximate Payoff-Monotone Equilibrium"
+  (arXiv:1907.12408, v6 posted 2026-11-25, comment "Previously circulated as
+  'Empirical strategy-proofness'"; still unpublished, no journal ref).
+  Alex asked whether to claim it on arXiv (not needed; Velez is submitter
+  and maintains it) and whether to link it (it was already listed under the
+  old title with the stale June 2022 TAMU PDF).
+- research.html card updated: new title, both links now
+  arxiv.org/abs/1907.12408 (always-current version), abstract replaced with
+  the v6 abstract. Equilibrium tag kept. W3C: 0 messages. The TAMU-hosted
+  ESP-June142022.pdf itself is untouched (hosting rule applies to the files,
+  not our link).
+- cv_brown.tex retitled (title case per CV convention), compiled twice,
+  PDF copied to assets/. The 2019 ESA presentation entry keeps its
+  historical title on purpose. Pub count unchanged (32).
+- Scholars@TAMU deliberately unchanged: the undated claimed record and the
+  pending arXiv item stay as decided 2026-11-18 (see session-log.md).
