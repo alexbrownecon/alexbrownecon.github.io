@@ -1512,3 +1512,15 @@ I also study the tools of experimental economics themselves, especially whether 
   historical title on purpose. Pub count unchanged (32).
 - Scholars@TAMU deliberately unchanged: the undated claimed record and the
   pending arXiv item stay as decided 2026-11-18 (see session-log.md).
+
+## 2026-11-27 — Economic Inquiry 2023 title corrected
+
+- METARET (Crosetto & Golovanova) wrote about the risk-task data in Ashraf,
+  Brown, Burris & Vitaku (doi:10.1111/ecin.13143) and gave the title without
+  "Additional". Crossref, the publisher's record, agrees: "Aggregate and
+  individual effects of information in a coordination (traffic) game",
+  61(4): 818-850. The CV and research.html had the extra word, probably
+  left over from the working-paper title.
+- Removed "Additional" from research.html and cv_brown.tex (title case per
+  CV convention). CV compiled twice, PDF copied to assets/. Venue, pages,
+  links, and tags unchanged. The TAMU PDF filename is untouched.
